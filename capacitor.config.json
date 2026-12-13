@@ -1,0 +1,6 @@
+{
+  "appId": "com.chemops.production",
+  "appName": "ChemOps",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#102b3f"><meta name="description" content="Offline-first industrial chemical production management">
+<link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="styles.css">
+<title>ChemOps | Production Management</title>
+</head>
+<body>
+<div id="login" class="login-wrap">
+  <div class="login-card">
+    <div class="brand-mark">C</div><p class="eyebrow">INDUSTRIAL OPERATIONS</p><h1>ChemOps</h1>
+    <p class="muted">Chemical Production Management</p>
+    <label>Username<input id="username" autocomplete="username" value="admin"></label>
+    <label>Password<input id="password" type="password" autocomplete="current-password" value="admin123"></label>
+    <button id="loginBtn" class="primary full">Sign in</button>
+    <p id="loginError" class="error"></p>
+    <div class="demo-hint">Demo: <b>admin / admin123</b> · <b>staff / staff123</b></div>
+  </div>
+</div>
+<div id="app" class="app hidden">
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-mark small">C</div><div><b>ChemOps</b><small>Production Suite</small></div></div>
+    <nav id="nav">
+      <button data-page="dashboard" class="nav-item active">▦ <span>Dashboard</span></button>
+      <button data-page="production" class="nav-item">⚙ <span>Production</span></button>
+      <button data-page="inventory" class="nav-item">▤ <span>Inventory</span></button>
+      <button data-page="batches" class="nav-item">▣ <span>Batch Tracking</span></button>
+      <button data-page="quality" class="nav-item">✓ <span>Quality Control</span></button>
+      <button data-page="dispatch" class="nav-item">⇢ <span>Dispatch</span></button>
+      <button data-page="reports" class="nav-item">▥ <span>Reports</span></button>
+    </nav>
+    <div class="side-bottom"><span class="sync-dot"></span><span id="syncLabel">Offline-ready</span><button id="logoutBtn" class="logout">↪ Sign out</button></div>
+  </aside>
+  <main class="main">
+    <header class="topbar"><div><p class="eyebrow" id="dateLine">OPERATIONS</p><h2 id="pageTitle">Dashboard</h2></div><div class="user-chip"><div class="avatar" id="avatar">A</div><div><b id="userName">Admin</b><small id="userRole">Administrator</small></div></div></header>
+    <section id="content" class="content"></section>
+    <footer>© ChemOps · Local data is stored on this device. Export backups regularly.</footer>
+  </main>
+</div>
+<div id="toast" class="toast"></div>
+<script src="app.js"></script>
+</body></html>

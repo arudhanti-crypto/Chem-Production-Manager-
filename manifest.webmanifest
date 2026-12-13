@@ -1,0 +1,10 @@
+{
+  "name": "ChemOps Chemical Production Management",
+  "short_name": "ChemOps",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f3f6f8",
+  "theme_color": "#102b3f",
+  "description": "Offline-first industrial chemical production management",
+  "icons": []
+}
